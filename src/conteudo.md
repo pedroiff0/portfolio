@@ -3,7 +3,7 @@ publish: false
 title: Portfólio (conteúdo em pt-BR)
 type: esboco
 created: '2026-11-03T15:28:39-03:00'
-modified: 2026-11-15T16:00:38-03:00
+modified: 2026-11-15T17:16:20-03:00
 published: '2026-11-03T15:28:39-03:00'
 tags:
   - esboco
